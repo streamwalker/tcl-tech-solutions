@@ -17,18 +17,13 @@ const IBMNavigation = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
-          <div className="flex items-center space-x-8">
-            <Link to="/" className="flex items-center space-x-3">
-              <img 
-                src="/VetOwnedLogo.jpg" 
-                alt="TCL" 
-                className="h-8 w-8 rounded-sm object-cover"
-              />
-              <span className="text-2xl font-semibold text-foreground">TCL</span>
+          <div className="flex items-center space-x-4">
+            <Link to="/" className="flex shrink-0 items-center" aria-label="TCL Tech Solutions home">
+              <img src="/assets/share/tcl-light.svg" alt="TCL Tech Solutions" width="1017" height="376" className="w-[124px] h-auto" />
             </Link>
 
             {/* Main Navigation - Desktop */}
-            <div className="hidden lg:flex items-center space-x-8">
+            <div className="hidden xl:flex items-center space-x-4 text-sm">
               <DropdownMenu>
                 <DropdownMenuTrigger className="flex items-center space-x-1 text-foreground hover:text-primary transition-colors py-2">
                   <span className="font-medium">Services</span>
@@ -191,7 +186,7 @@ const IBMNavigation = () => {
           </div>
 
           {/* Right side actions */}
-          <div className="hidden lg:flex items-center space-x-4">
+          <div className="hidden xl:flex items-center space-x-2">
             <Button variant="ghost" size="sm" className="text-foreground">
               <Search className="h-4 w-4" />
             </Button>
@@ -219,10 +214,12 @@ const IBMNavigation = () => {
           </div>
 
           {/* Mobile menu button */}
-          <div className="lg:hidden">
+          <div className="xl:hidden">
             <Button
               variant="ghost"
               size="sm"
+              aria-label={isOpen ? "Close navigation" : "Open navigation"}
+              aria-expanded={isOpen}
               onClick={() => setIsOpen(!isOpen)}
             >
               {isOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
@@ -233,7 +230,7 @@ const IBMNavigation = () => {
 
       {/* Mobile menu */}
       {isOpen && (
-        <div className="lg:hidden border-t border-border bg-white">
+        <div className="xl:hidden border-t border-border bg-white">
           <div className="px-4 py-6 space-y-6">
             <div className="space-y-4">
               <Link to="/services" className="block text-lg font-medium text-foreground">Services</Link>

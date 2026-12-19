@@ -94,8 +94,8 @@ html[data-segments="book"] .tcl-home .tcl-tabs { flex-wrap: wrap; }
 html[data-segments="book"] .tcl-home .tcl-project { min-height: 300px; }
 html[data-segments="book"] .tcl-home .tcl-footer .grid { grid-template-columns: minmax(0,1fr); }
 
-html[data-segments="book"] .tcl-secondary-nav :is(.md\:flex,.lg\:flex) { display: none; }
-html[data-segments="book"] .tcl-secondary-nav :is(.md\:hidden,.lg\:hidden) { display: block; }
+html[data-segments="book"] .tcl-secondary-nav :is(.md\:flex,.lg\:flex,.xl\:flex) { display: none; }
+html[data-segments="book"] .tcl-secondary-nav :is(.md\:hidden,.lg\:hidden,.xl\:hidden) { display: block; }
 html[data-segments="book"] #root:not(:has(.tcl-home)) :is([class*="md:grid-cols-"],[class*="lg:grid-cols-"]) { grid-template-columns: minmax(0,1fr); }
 
 html[data-segments="book"] .tcl-cookie-banner { left: var(--segment-1-left); width: var(--segment-1-width); max-height: calc(var(--visible-height,100dvh) - 24px); overflow: auto; }

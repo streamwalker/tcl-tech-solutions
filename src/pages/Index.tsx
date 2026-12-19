@@ -117,7 +117,9 @@ function Navbar({ activeSection }: { activeSection: string }) {
   }, [open]);
   return <nav ref={nav} className="tcl-nav" aria-label="Main navigation">
     <div className="tcl-nav-inner">
-      <a className="tcl-wordmark" href="#hero" aria-label="TCL Tech Solutions home" onClick={() => setOpen(false)}><span>TCL</span><span>TECH SOLUTIONS<small>THE CONNECTED LIFESTYLE</small></span></a>
+      <a className="tcl-wordmark" href="#hero" aria-label="TCL Tech Solutions home" onClick={() => setOpen(false)}>
+        <img src="/assets/share/tcl-dark.svg" alt="TCL Tech Solutions" width="1017" height="376" />
+      </a>
       <div className="tcl-nav-primary">{mainLinks.map(link => <a key={link.href} href={link.href} aria-current={activeSection === link.href.slice(1) ? "location" : undefined}>{link.label}</a>)}</div>
       <div className="tcl-nav-actions"><a className="tcl-nav-quote" href="#contact" onClick={() => setOpen(false)}>Let's connect <ArrowUpRight size={15} /></a><button ref={toggle} className="tcl-nav-toggle" aria-expanded={open} aria-controls="tcl-navigation-panel" aria-label={open ? "Close navigation" : "Open navigation"} onClick={() => setOpen(!open)}>{open ? <X size={22} /> : <Menu size={22} />}<span>Explore</span></button></div>
     </div>

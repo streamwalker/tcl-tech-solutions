@@ -52,6 +52,12 @@ const Footer = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-8">
           {/* Company Info */}
           <div className="lg:col-span-2">
+            <div className="flex flex-wrap items-center gap-5 mb-4">
+              <Link to="/" aria-label="TCL Tech Solutions home">
+                <img src="/assets/share/tcl-dark.svg" alt="TCL Tech Solutions" width="1017" height="376" className="w-[152px] h-auto" loading="lazy" />
+              </Link>
+              <img src="/VetOwnedLogo.jpg" alt="Veteran Owned Business" width="500" height="375" className="w-20 h-auto rounded-sm" loading="lazy" />
+            </div>
             <h3 className="text-2xl font-bold text-blue-400 mb-4">
               The Connected Lifestyle
             </h3>
